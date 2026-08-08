@@ -1,0 +1,16 @@
+#personal expense calculator
+money_1=float(input("how much money you have:"))
+item_1=str(input("what is your item "))
+price_1=float(input("price of item "))
+print(f"your item is: {item_1}={price_1} ")
+item_2=str(input("what is your 2nd item "))
+price_2=float(input("price of item is: "))
+print(f"your item is: {item_2}= {price_2} ")
+item_3=str(input("enter your item name: "))
+price_3=float(input("price of that item: "))
+print(f"your product is {item_3}={price_3}")
+total=(price_1+price_2+price_3)
+expense = total
+remaining = (money_1 - total)
+print(f"your expense is: {expense} ")
+print (f"your remaining is :{remaining}")
